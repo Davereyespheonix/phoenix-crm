@@ -22,11 +22,11 @@ export function languageFor(country: string): string {
 
 export const config = {
   companyName: process.env.COMPANY_NAME || "Phoenix Refining",
-  companyPitch: process.env.COMPANY_PITCH || "",
+  companyPitch: process.env.COMPANY_PITCH || "We buy and refine platinum group metals: rhodium, iridium and ruthenium, including rhodium dore bars and plating solutions. Materials are evaluated on arrival, followed by a report, a quote and prompt payment.",
   senderName: process.env.SENDER_NAME || "",
   senderTitle: process.env.SENDER_TITLE || "",
-  supplierKeywords: list(process.env.DISCOVERY_SUPPLIER_KEYWORDS, ["scrap metal", "metal recycling", "precious metals"]),
-  generatorKeywords: list(process.env.DISCOVERY_GENERATOR_KEYWORDS, ["electronics manufacturing", "catalyst", "plating"]),
+  supplierKeywords: list(process.env.DISCOVERY_SUPPLIER_KEYWORDS, ["precious metal recycling", "pgm", "rhodium", "iridium", "ruthenium"]),
+  generatorKeywords: list(process.env.DISCOVERY_GENERATOR_KEYWORDS, ["electroplating", "rhodium plating", "catalyst", "spark plugs", "crucibles"]),
   locations: list(process.env.DISCOVERY_LOCATIONS, []),
   titles: list(process.env.DISCOVERY_TITLES, ["owner", "ceo", "general manager", "procurement", "purchasing", "operations", "plant manager", "environmental", "sustainability"]),
   maxNewPerRun: parseInt(process.env.RUN_MAX_NEW_COMPANIES || "10", 10),

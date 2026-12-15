@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 // Password gate for the whole app (HTTP Basic). The cron route checks CRON_SECRET itself.
-export const config = { matcher: ["/((?!api/cron|_next/static|_next/image|favicon.ico).*)"] };
+export const config = { matcher: ["/((?!api/cron|_next/static|_next/image|favicon.ico|logo.svg).*)"] };
 
 export function middleware(req: NextRequest) {
   const password = process.env.APP_PASSWORD;
